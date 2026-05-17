@@ -1,0 +1,28 @@
+{
+  "caseId": "case-002",
+  "caseSlug": "the-blackwood-manor",
+  "startedAt": "2026-05-07T18:30:00.000Z",
+  "status": "solved",
+  "mode": "narrator",
+  "currentSuspect": null,
+  "evidenceFound": [
+    "autopsy-001",
+    "forensic-001",
+    "doc-001",
+    "testimony-001",
+    "med-001",
+    "digital-001",
+    "physical-001"
+  ],
+  "suspectsInterviewed": [
+    "maggie-chen",
+    "helena-cross"
+  ],
+  "locationsVisited": [
+    "the-study",
+    "edwards-bedroom"
+  ],
+  "hintsUsed": 0,
+  "actionCount": 9,
+  "notes": []
+}

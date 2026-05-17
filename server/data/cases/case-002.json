@@ -1,0 +1,550 @@
+{
+  "id": "case-002",
+  "title": "The Blackwood Manor Murder",
+  "type": "crime",
+  "difficulty": 3,
+  "estimatedTime": "1hr",
+  "setting": {
+    "location": "Blackwood Manor",
+    "timePeriod": "rural Cotswolds, England, present day",
+    "atmosphere": "Old money, creaking floorboards, storm outside. A weekend birthday gathering where everyone has something to hide."
+  },
+  "solution": {
+    "culprit": "Dr. Helena Cross",
+    "motive": "Edward had discovered that Helena had been over-prescribing controlled substances to wealthy patients for years — a practice that would end her career, her medical license, and likely put her in prison. Three days before the party, Edward drafted a formal complaint to the General Medical Council. Helena found the draft in his desk Saturday afternoon when she went to \"check on his medication.\" She had hours, not days, to act.",
+    "method": "Helena replaced Edward's evening heart medication capsules with hand-filled capsules containing concentrated foxglove extract. Foxglove is the natural source of digitalis — in therapeutic doses it treats heart conditions, but in concentrated form it causes fatal cardiac arrhythmia that mimics a natural heart attack. As his physician, Helena had unrestricted access to his medication, knew his exact dosage schedule, and knew that a digitalis death in a cardiac patient would initially pass as natural. She performed the switch Saturday afternoon during a routine \"check-up\" in his bedroom. Edward took his evening dose after retiring to his study at 10:30 PM, locked the door as was his habit, and died sometime between midnight and 2 AM.",
+    "timeline": [
+      {
+        "time": "Friday 4:00 PM",
+        "event": "Arrive at Blackwood Manor for Edward's birthday weekend",
+        "actor": "All guests",
+        "hidden": false
+      },
+      {
+        "time": "Friday 7:00 PM",
+        "event": "Welcome dinner, casual. First tensions visible.",
+        "actor": "All",
+        "hidden": false
+      },
+      {
+        "time": "Saturday 10:00 AM",
+        "event": "Begins appraising Edward's art collection",
+        "actor": "Raphael Stone",
+        "hidden": false
+      },
+      {
+        "time": "Saturday 11:30 AM",
+        "event": "Edward confronts Raphael about a suspected forgery. Heated exchange.",
+        "actor": "Edward, Raphael",
+        "hidden": false
+      },
+      {
+        "time": "Saturday 2:00 PM",
+        "event": "Goes to Edward's bedroom to \"check his medication.\" Finds the GMC draft letter in his desk. Switches his capsules.",
+        "actor": "Helena Cross",
+        "hidden": false
+      },
+      {
+        "time": "Saturday 2:45 PM",
+        "event": "Returns downstairs, composes herself, joins afternoon tea",
+        "actor": "Helena Cross",
+        "hidden": false
+      },
+      {
+        "time": "Saturday 3:30 PM",
+        "event": "Argument in the garden about the prenuptial agreement. Edward mentions \"changes coming.\"",
+        "actor": "Edward, Victoria",
+        "hidden": false
+      },
+      {
+        "time": "Saturday 5:00 PM",
+        "event": "Caught by Maggie near the art storage. Claims he was \"just looking.\"",
+        "actor": "Thomas Blackwood",
+        "hidden": false
+      },
+      {
+        "time": "Saturday 7:00 PM",
+        "event": "Birthday dinner. Strained toasts. Edward makes a cryptic speech about \"honesty\" and \"debts coming due.\"",
+        "actor": "All",
+        "hidden": false
+      },
+      {
+        "time": "Saturday 9:30 PM",
+        "event": "Excuses himself to the library. Makes a 90-minute phone call to his law partner.",
+        "actor": "James Hargrove",
+        "hidden": false
+      },
+      {
+        "time": "Saturday 10:00 PM",
+        "event": "Brief whispered exchange in the hallway outside the library.",
+        "actor": "Victoria, James",
+        "hidden": false
+      },
+      {
+        "time": "Saturday 10:30 PM",
+        "event": "Retires to his study with a glass of port. Locks the door from inside. Takes his evening medication.",
+        "actor": "Edward",
+        "hidden": false
+      },
+      {
+        "time": "Saturday 11:00 PM",
+        "event": "Retire to their rooms",
+        "actor": "Most guests",
+        "hidden": false
+      },
+      {
+        "time": "Sunday 12:00-2:00 AM",
+        "event": "Dies of digitalis-induced cardiac arrhythmia. Alone in locked study.",
+        "actor": "Edward",
+        "hidden": false
+      },
+      {
+        "time": "Sunday 7:30 AM",
+        "event": "Discovers she can't enter the study. Door locked. Calls for Maggie.",
+        "actor": "Victoria",
+        "hidden": false
+      },
+      {
+        "time": "Sunday 7:45 AM",
+        "event": "Break down the study door. Find Edward slumped in his chair.",
+        "actor": "Maggie, Thomas",
+        "hidden": false
+      },
+      {
+        "time": "Sunday 7:50 AM",
+        "event": "Examines the body. Declares death by apparent cardiac arrest. Calls emergency services.",
+        "actor": "Helena Cross",
+        "hidden": false
+      },
+      {
+        "time": "Sunday 8:30 AM",
+        "event": "Arrive. Initially treat as natural death. Body transported.",
+        "actor": "Police",
+        "hidden": false
+      },
+      {
+        "time": "Monday 3:00 PM",
+        "event": "Toxicology results: lethal levels of digitalis. Case reclassified as homicide.",
+        "actor": "Coroner",
+        "hidden": false
+      }
+    ],
+    "keyEvidence": [
+      "autopsy-001",
+      "med-001",
+      "doc-001",
+      "digital-001"
+    ]
+  },
+  "suspects": [
+    {
+      "name": "Dr. Helena Cross",
+      "role": "Edward's family physician for fifteen years, attending as a guest",
+      "description": "Helena is competent, composed, and quietly desperate. She built her practice on discretion — wealthy patients trust her because she doesn't ask uncomfortable questions, and she prescribes what they ask for. This convenience has become a criminal enterprise: systematic over-prescription of controlled substances. Edward discovered the pattern three days before the party and was preparing to report her. Helena arrived at Blackwood Manor knowing her career, her freedom, and her reputation were measured in days.",
+      "appearance": "Average height, athletic build (she runs). Dark brown hair cut in a practical bob, wire-rimmed glasses. Minimal makeup. Wears a navy cardigan over a white blouse and tailored trousers — dressed like a professional even on a weekend away. Carries a leather medical bag that never leaves her side. Clean, short nails. Steady hands.",
+      "alibi": "Says she spent Saturday evening reading in the small sitting room adjacent to the dining room. Claims she went to bed at 10:45 PM and slept through the night. Was woken Sunday morning by the commotion and came downstairs to find Thomas and Maggie breaking down the study door. She examined Edward and \"immediately recognised the signs of cardiac arrest.\"",
+      "alibiTruth": "Helena did not spend the evening quietly reading. At approximately 2:00 PM Saturday, she went to Edward's bedroom under the pretense of checking his medication — a routine she'd performed many times. While there, she found Edward's draft letter to the General Medical Council on his desk. The letter named her specifically, listing fourteen counts of over-prescribing. She had brought the foxglove capsules with her to the manor — she'd prepared them at home from foxglove plants in her garden, intending to use them only if Edward showed signs of acting. The letter confirmed he was. She switched eleven capsules in his medication bottle and returned the bottle to the nightstand. She spent the rest of the evening maintaining composure.",
+      "motive": "- **Strength**: strong\nFourteen counts of over-prescribing controlled substances to wealthy patients. The GMC complaint would trigger a formal investigation. At minimum: loss of medical license. Likely: criminal prosecution, prison time. Helena had spent twenty years building her career. She saw no option that preserved her life as she knew it.",
+      "secrets": [
+        "She has been systematically over-prescribing opioids and benzodiazepines to wealthy clients for years — not out of malice, but because saying yes kept her client list growing",
+        "She switched Edward's medication with concentrated foxglove extract Saturday afternoon",
+        "She found and read Edward's draft GMC complaint — she knows exactly why he was going to report her",
+        "The foxglove extract was prepared at her home using plants from her own garden — she planned this before arriving at the manor",
+        "She declared \"cardiac arrest\" Sunday morning deliberately — to establish the natural death narrative before anyone could question it"
+      ],
+      "personality": "Clinically calm. Helena answers questions with medical precision — she's the expert in the room and uses her authority to control the conversation's frame. She doesn't get emotional; she gets technical. When discussing Edward's death, she retreats into medical terminology as a shield. She's helpful in a way that subtly directs attention away from herself — volunteering information about other suspects while appearing cooperative. Her weakness is that she can't fully suppress her relief that Edward is dead, which occasionally surfaces as inappropriate composure.",
+      "tellSigns": [
+        "Slips into clinical passive voice — \"The medication was administered\" instead of \"He took his medication\" — distancing language that separates her from the act",
+        "Adjusts her glasses before answering questions about Saturday afternoon — a micro-delay she uses to compose her response",
+        "Overly precise about medical details but vaguely imprecise about her own movements — she can describe digitalis pharmacokinetics but can't recall exactly when she went upstairs",
+        "Never says Edward's name when discussing his death — refers to \"the patient\" or \"the deceased\" — depersonalisation as a coping mechanism"
+      ]
+    },
+    {
+      "name": "James Hargrove",
+      "role": "Blackwood family solicitor, Edward's long-time friend",
+      "description": "James is the kind of man who builds his life on appearances. Successful practice, trusted advisor, old friend of the family. Behind it, he's been sleeping with his client's wife for eight months and skimming fees from estate management. He arrived at the birthday weekend terrified that Edward had discovered the affair and half-expecting a confrontation that never came — because Edward's attention was elsewhere entirely.",
+      "appearance": "Medium build, greying hair combed neatly, clean-shaven. Wears a tweed sport coat, oxford shirt, and reading glasses he removes when making a point. Well-maintained shoes. Carries himself with the posture of someone who's always performing authority. Looks ten years older when he's worried, which is most of the weekend.",
+      "alibi": "Says he excused himself from the group after dinner around 9:30 PM and spent the evening in the library making phone calls to his law partner about a complex property transaction. Claims he was on the phone until approximately 11:00 PM, then went directly to bed.",
+      "alibiTruth": "James was in the library on the phone, but the call to his law partner lasted approximately 90 minutes (9:30-11:00 PM), confirmed by phone records. However, at approximately 10:00 PM, he stepped into the hallway for a brief whispered conversation with Victoria — they were discussing whether Edward suspected the affair. This exchange lasted two to three minutes and was witnessed by Maggie from the servants' corridor. James returned to the library and continued his call. He did not visit Edward or the study.",
+      "motive": "- **Strength**: moderate\nIf Edward discovered the affair with Victoria, James would lose his most important client, face professional disgrace, and likely be sued for breach of fiduciary duty. Additionally, James has been overcharging on estate management fees — small amounts, but consistently, for years. Discovery of either secret would be catastrophic. However, James had no reason to believe Edward knew about either — his anxiety was precautionary, not reactive.",
+      "secrets": [
+        "Eight-month affair with Victoria Blackwood",
+        "Has been overcharging estate management fees by approximately 3-5% for the past six years (total: approximately £180,000)",
+        "He was the one who drafted Edward's current will — he knows exactly what Victoria inherits and has been privately terrified that his connection to both the wife and the will creates a damning pattern if anyone connects them",
+        "He briefly considered advising Edward to change the will to disinherit Victoria — as a way to pre-emptively distance himself from the affair — but couldn't bring himself to do it"
+      ],
+      "personality": "Formal, measured, lawyerly. James speaks in careful paragraphs. He qualifies every statement, hedges every claim, and never says anything he hasn't vetted internally first. He's excellent at deflecting — thirty years of legal practice have made him an expert at answering the question he wishes had been asked. When truly cornered, he becomes very quiet and very still, then asks for \"a moment to collect his thoughts.\"",
+      "tellSigns": [
+        "Removes his reading glasses and cleans them — a stalling gesture he performs when formulating a careful non-answer",
+        "Uses legal qualifiers excessively — \"to the best of my recollection,\" \"I believe,\" \"as far as I'm aware\" — the more qualifiers, the less truthful the statement",
+        "Avoids being in the same room as Victoria when others are watching — and when forced to, addresses her with conspicuous formality (\"Mrs. Blackwood\")",
+        "Checks his phone when stressed — not reading anything, just needing something to do with his hands"
+      ]
+    },
+    {
+      "name": "Margaret \"Maggie\" Chen",
+      "role": "Head housekeeper at Blackwood Manor for 30 years",
+      "description": "Maggie is the manor's memory. She has been at Blackwood Manor since Thomas was eight years old, arriving just two years after Edward's first wife, Lin, died. She's efficient, observant, and fiercely protective of the house and — quietly — of Thomas. Everyone underestimates her because she's \"the help.\" This is her greatest advantage. She sees everything, hears everything, and says almost nothing unless asked.",
+      "appearance": "Small, sturdy build. Black hair streaked with silver, pulled back in a practical bun. Round face, warm brown eyes that miss nothing. Wears a dark grey dress with a cream apron when working, which is always. Reading glasses on a chain around her neck. Moves through the house silently — years of practice. Hands that are never still.",
+      "alibi": "Says she finished her evening duties at approximately 10:45 PM Saturday — brought Edward his glass of port to the study at 10:30, tidied the dining room, checked the kitchen, and retired to her quarters on the ground floor. Was woken by Victoria's knocking and calling at 7:30 AM Sunday. Helped Thomas break down the study door.",
+      "alibiTruth": "Maggie's account is mostly accurate, but she omits key observations. After bringing Edward his port at 10:30, she did not go directly to her quarters. She lingered in the servants' corridor — a hidden passage that runs parallel to the main hallway — as was her habit. From there, she observed:\n- Victoria and James's whispered hallway conversation at approximately 10:00 PM (she saw them before the port delivery)\n- Helena Cross going upstairs Saturday afternoon around 2:00 PM and returning at 2:45 PM\n- Thomas near the art storage room at 5:00 PM\nShe reported the Thomas sighting to Edward but did not mention Victoria and James. She is protecting Thomas from the art theft discovery and protecting the household's stability by not revealing the affair.",
+      "motive": "- **Strength**: moderate\nEdward was planning to sell Blackwood Manor. For Maggie, this isn't just losing a job — it's losing her home, her purpose, and her proximity to Thomas, whom she considers a nephew. However, Maggie's attachment to the house, while deep, wouldn't drive her to murder. Her greater fear is exposure of her true identity.",
+      "secrets": [
+        "She is Lin Chen's older sister — Edward's first wife's sibling. She came to the manor two years after Lin's death, using a different surname, to watch over Thomas. Edward never knew.",
+        "She saw Helena go to Edward's bedroom Saturday afternoon and return 45 minutes later looking shaken",
+        "She saw Victoria and James together in the hallway Saturday night",
+        "She caught Thomas near the art storage and reported it to Edward — but downplayed it, telling Edward that Thomas was \"just nostalgic\"",
+        "She has been quietly cataloguing which art pieces Thomas has removed from the house — she's been covering for him"
+      ],
+      "personality": "Reserved, precise, and observant. Maggie speaks only when spoken to but answers with unexpected detail. She's been invisible in this household for thirty years, which means she's accumulated thirty years of watching people lie. She respects authority but doesn't defer — she'll correct factual errors firmly. Her loyalty is to the house and to Thomas, in that order. She dislikes Victoria but would never say so directly. She radiates a quiet competence that makes people trust her, and she uses that trust to control what information flows.",
+      "tellSigns": [
+        "Busies her hands with something — folding a cloth, straightening objects — when omitting information",
+        "Answers a slightly different question than the one asked — precision in the wrong direction",
+        "Refers to the past tense prematurely — \"The house was peaceful\" — as if the story is already over",
+        "When discussing her background, becomes unusually brief — thirty years of detailed observations compress into single sentences about herself"
+      ]
+    },
+    {
+      "name": "Raphael Stone",
+      "role": "Art dealer invited to appraise Edward's collection for potential sale",
+      "description": "Raphael is charming, cosmopolitan, and a fraud. He runs a legitimate art dealing business as a front for selling high-quality forgeries to collectors who can't tell the difference — and won't publicly admit it if they find out. Edward recently discovered that a Modigliani he purchased through Raphael for £200,000 was a forgery. Raphael was invited to the birthday weekend ostensibly to appraise the collection for sale, but he suspects Edward is setting a trap. He came anyway because refusing would confirm guilt.",
+      "appearance": "Lean, sharp-featured, olive skin, dark curly hair. Impeccably dressed — even at a country weekend, he wears a fitted charcoal suit with no tie, suede loafers, a pocket square. Thin-framed designer glasses he wears pushed up on his head when examining art. Gold signet ring on his left pinky. Moves like someone who's always aware of being watched.",
+      "alibi": "Says he spent Saturday evening after dinner in the gallery wing examining paintings. Claims he was making notes until approximately 11:15 PM, then retired to his guest room. Slept through the night. Heard the commotion Sunday morning but didn't come downstairs until summoned.",
+      "alibiTruth": "Raphael was in the gallery wing as claimed, but he wasn't appraising — he was photographing the Modigliani that Edward had confronted him about, trying to assess whether the forgery was detectable by anyone other than Edward. He also searched the gallery for any documentation Edward might have collected as evidence. He found nothing — the evidence was in Edward's study, which was locked. He genuinely went to bed at 11:15 and slept poorly. He had a one-way flight to Buenos Aires booked for Monday morning.",
+      "motive": "- **Strength**: strong (apparent), moderate (actual)\nEdward's discovery of the Modigliani forgery threatened to unravel Raphael's entire operation. If Edward went public, other collectors would re-examine their Raphael Stone purchases, and a pattern of forgeries would emerge. Raphael would face criminal fraud charges across multiple jurisdictions. However, Raphael's response to threat has always been to run, not fight. He had an exit strategy already in motion — the Buenos Aires flight, a contact in South America, liquid assets moved offshore. Murder was never in his playbook.",
+      "secrets": [
+        "The Modigliani he sold Edward is a forgery, along with at least six other works sold to various collectors",
+        "He has a one-way flight booked to Buenos Aires for Monday morning — he was planning to flee",
+        "Edward confronted him about the forgery Saturday morning at 11:30 AM — a heated exchange overheard by Maggie",
+        "He spent Saturday evening searching the gallery for evidence Edward might have compiled against him",
+        "He's been to Blackwood Manor before — three previous visits for sales — and knows the layout better than a first-time guest should"
+      ],
+      "personality": "Slick, articulate, and disarmingly candid about everything except the things that matter. Raphael uses charm as a tool — he'll share personal anecdotes, make self-deprecating jokes, and appear completely transparent while carefully omitting critical facts. He's the kind of person who tells you nine truths to sell one lie. When pressed into genuinely uncomfortable territory, the charm doesn't drop — it intensifies, becoming almost manic. He talks faster and makes more eye contact, not less.",
+      "tellSigns": [
+        "Gets more charming, not less — increased eye contact, warmer smile, more elaborate language",
+        "Offers unprompted details about other people — redirecting attention by being \"helpful\"",
+        "Knows too much about the house layout for someone who's \"just here for the weekend\" — mentions rooms and corridors he shouldn't be familiar with",
+        "Touches his signet ring — rotates it — when the conversation approaches the forgery topic"
+      ]
+    },
+    {
+      "name": "Thomas Blackwood",
+      "role": "Edward's only son, from his first marriage",
+      "description": "Thomas is the diminished version of his father — same sharp features, same commanding voice, but none of the discipline. He grew up in Blackwood Manor and considers it his birthright, which makes Victoria's presence an insult and his father's recent talk of selling the estate a betrayal. He drinks too much, spends too much, and has been quietly drowning for years.",
+      "appearance": "Tall and lean, dark hair going thin at the temples. Edward's jawline but softer. Wears expensive clothes that don't quite fit right — a navy blazer, open-collar shirt, no tie. A vintage Omega watch he fidgets with constantly. Slightly bloodshot eyes. Looks like he hasn't slept properly in weeks.",
+      "alibi": "Says he spent Saturday evening in the drawing room after dinner, had a few drinks alone, then went to bed around 11:30 PM. Claims he slept through the night and was woken by Victoria's shouting on Sunday morning.",
+      "alibiTruth": "Thomas did drink in the drawing room, but he also spent part of the evening in the east wing near the art storage room. At approximately 5 PM Saturday, Maggie caught him near the storage room — he claimed he was \"just looking.\" In truth, he was photographing paintings to send to a dealer in London who'd been helping him sell pieces quietly. He went to bed around 11:30 as claimed, but he was drunk and anxious, not sleeping peacefully.",
+      "motive": "- **Strength**: strong (apparent), weak (actual)\nThomas owes £400,000 to a private lending group with connections to organised crime. He needs money desperately. Under the current will, he inherits the estate and a significant portion of Edward's wealth. This makes him the most obvious suspect — which is exactly what makes him a red herring. Thomas's actual strategy was to steal and sell art pieces quietly, not kill his father. He needed the collection intact and unmonitored, which required Edward alive and distracted.",
+      "secrets": [
+        "Owes £400,000 to dangerous creditors — they've given him until the end of the month",
+        "Has been stealing small art pieces from the manor and selling them through a discreet dealer in London",
+        "Watched Victoria and Edward argue in the garden Saturday afternoon from an upstairs window — heard fragments about \"the prenup\" and \"changes\"",
+        "Knows Victoria is having an affair (overheard a phone conversation weeks ago) but hasn't confronted her — it's leverage he's saving"
+      ],
+      "personality": "Defensive, combative, and self-pitying in turns. Thomas approaches interrogation the way he approaches everything — with bravado that collapses under sustained pressure. He's quick to anger and quick to deflect blame. He'll attack Victoria's character before admitting his own faults. Beneath the bluster, there's genuine grief he doesn't know how to express.",
+      "tellSigns": [
+        "Fidgets with his Omega watch — twisting the crown, checking the time without seeing it",
+        "Leans back and crosses his arms when confronted with facts, then immediately uncrosses them — can't commit to the posture",
+        "Says \"look\" or \"listen\" before statements that are about to be misleading — \"Look, I didn't need Father's money\""
+      ]
+    },
+    {
+      "name": "Victoria Blackwood",
+      "role": "Edward's second wife, 14 years his junior",
+      "description": "Elegant, poised, and deeply aware of her precarious position as the second wife. Victoria married Edward twelve years ago after his first wife's death. She's intelligent and socially adept, but the household has never fully accepted her — especially Thomas. She's spent a decade performing the role of Lady Blackwood while privately feeling like an impostor in someone else's house.",
+      "appearance": "Tall, slender, shoulder-length auburn hair with deliberate grey streaks she refuses to colour. High cheekbones, green eyes, subtle makeup. Wears a charcoal cashmere wrap over a cream blouse. Pearl earrings — a gift from Edward on their fifth anniversary. Hands that gesture precisely when she speaks.",
+      "alibi": "Says she retired to her bedroom at 10:15 PM Saturday after saying goodnight to Edward in the hallway. She read for an hour, then slept. She discovered the locked study at 7:30 AM Sunday when she went to bring Edward his morning tea — a ritual she'd maintained for years.",
+      "alibiTruth": "Victoria did go to her room at 10:15, but she didn't sleep until well after midnight. She spent the evening texting James Hargrove, who was in the library downstairs. They were discussing whether Edward had discovered their affair. At approximately 10:00 PM, she briefly met James in the upstairs hallway for a whispered conversation — witnessed by Maggie from the servants' corridor. She returned to her room and eventually slept. She had no contact with Edward after saying goodnight.",
+      "motive": "- **Strength**: moderate\nVictoria stands to inherit the majority of the estate under the current will. Edward had recently hinted at \"making changes\" — which Victoria feared meant disinheriting her. However, her actual strategy was to renegotiate the prenuptial agreement, not murder. She needed Edward alive and amenable, not dead.",
+      "secrets": [
+        "She has been having an affair with James Hargrove for approximately eight months",
+        "She knows Edward was considering changes to the will, which is why she was pushing for prenup renegotiation",
+        "She saw Maggie watching her and James in the hallway and is terrified Maggie will tell the police"
+      ],
+      "personality": "Controlled and gracious under pressure, with the practised composure of someone who's spent years navigating hostile social environments. She answers questions fully but steers conversations toward her grief and her dedication to Edward. When cornered, she doesn't crack — she redirects with a question of her own. She's been performing a version of herself for so long that the performance is nearly seamless.",
+      "tellSigns": [
+        "Touches her pearl earring when discussing her relationship with Edward — the gesture is comfort-seeking, not affectionate",
+        "Uses the phrase \"of course\" before statements that are not obvious at all — \"Of course Edward and I were happy\"",
+        "Becomes overly specific about times when discussing Saturday night — rehearsed precision that real memory wouldn't have"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "autopsy-001",
+      "type": "forensic",
+      "title": "Toxicology Report — Edward Blackwood",
+      "content": "COTSWOLDS DISTRICT CORONER'S OFFICE\nTOXICOLOGY REPORT — PRELIMINARY\n\nCase No: CDO-2026-0847\nDeceased: Edward Blackwood, M, Age 72\nDate of Death: Approx. 00:00-02:00, Sunday 4 May 2026\nExamination Date: Monday 5 May 2026\n\nCAUSE OF DEATH: Acute digitalis toxicity resulting in fatal\nventricular arrhythmia.\n\nFINDINGS:\n- Blood digitalis level: 4.8 ng/mL (therapeutic range: 0.5-2.0 ng/mL)\n- Level consistent with ingestion of a concentrated digitalis\n  compound, estimated 4-8 hours before death\n- No other toxic substances detected\n- Blood alcohol: 0.04% (consistent with moderate wine consumption\n  and a glass of port)\n\nNOTES:\n- Deceased had a pre-existing cardiac condition (atrial fibrillation)\n  and was prescribed digoxin 0.25mg daily\n- At therapeutic doses, digitalis manages cardiac rhythm\n- At the levels detected, digitalis causes the opposite effect:\n  progressive arrhythmia leading to cardiac arrest\n- Death would have presented as apparent natural cardiac arrest\n- Initial on-scene assessment by Dr. H. Cross (family physician)\n  declared cardiac arrest — toxicology was ordered as standard\n  protocol for unattended death\n\nCONCLUSION: Manner of death reclassified from NATURAL to HOMICIDE.\nThe digitalis level is 2.4x the upper therapeutic range and cannot\nbe explained by the prescribed medication alone.",
+      "displayAs": "report",
+      "discoveredBy": "Available from the start of the investigation — this is what triggered the case reclassification from natural death to homicide.",
+      "significance": "Edward was poisoned with a concentrated form of digitalis — the same class of drug he was already taking for his heart. This is the foundational clue: the murder weapon is a weaponised version of his own medication. The 4-8 hour window before death places the ingestion at approximately 6:00-10:00 PM Saturday — but the medication was switched earlier (2 PM). The delayed onset is because the capsules released the foxglove extract over time.",
+      "redHerring": false,
+      "connectedTo": [
+        "med-001",
+        "med-002",
+        "doc-001"
+      ]
+    },
+    {
+      "id": "digital-001",
+      "type": "digital",
+      "title": "Dr. Helena Cross — Search History",
+      "content": "DIGITAL FORENSICS — DR. HELENA CROSS\nDevice: MacBook Pro (personal), recovered from guest room\nBrowser: Safari, private browsing disabled\n\nSEARCH HISTORY (Selected entries):\n\n28 April 2026 (Tuesday — 5 days before murder):\n  09:14 — \"digitalis purpurea toxicity levels\"\n  09:22 — \"foxglove extract preparation methods\"\n  09:35 — \"cardiac glycoside lethal dose body weight\"\n  09:41 — \"digitalis poisoning symptoms vs natural cardiac\n           arrest differences\"\n  09:58 — \"how long does digitalis take to cause death\"\n  10:12 — \"digoxin vs digitalis purpurea concentration\n           comparison\"\n\n29 April 2026 (Wednesday):\n  14:30 — \"gelatin capsule size 0 buy UK\"\n  14:35 — \"capsule filling by hand tutorial\"\n  14:42 — \"foxglove growing season UK when to harvest\"\n\n30 April 2026 (Thursday):\n  11:00 — \"GMC complaint process how long investigation\"\n  11:15 — \"over prescribing controlled substances UK\n           penalties\"\n  11:28 — \"medical license revocation appeal process\"\n  11:45 — \"prescription fraud prison sentence UK\"\n\nNOTES:\n- No attempt to use VPN or private browsing\n- Search pattern shows escalation: research → preparation\n  → consequences of NOT acting\n- The 30 April searches about GMC/penalties suggest she was\n  weighing her options — and chose murder over exposure\n- Browser cache also contains an order confirmation from\n  Amazon for Size 0 gelatin capsules, delivered 30 April",
+      "displayAs": "record",
+      "discoveredBy": "Player must specifically request a digital forensics check on Helena's devices, or ask to search her belongings. This is typically triggered after establishing Helena as a suspect through other evidence.",
+      "significance": "This is the most damning piece of evidence. Helena researched the exact method used to kill Edward — five days before his death. The search pattern reveals:\n1. **Premeditation** — she researched foxglove extraction and lethal dosing before the weekend\n2. **Method knowledge** — she specifically searched for how digitalis poisoning differs from natural cardiac arrest (she was planning to disguise the murder)\n3. **Capsule preparation** — she ordered empty capsules to fill with the foxglove extract\n4. **The tipping point** — on 30 April, she searched for GMC complaint procedures and prison sentences. She was calculating the cost of NOT killing Edward. The murder was a cold cost-benefit analysis.\n\nCombined with doc-001 (the GMC letter), med-001 (tampered capsules), and testimony-001 (Helena's 2 PM visit to the bedroom), this completes the proof chain.",
+      "redHerring": false,
+      "connectedTo": [
+        "med-001",
+        "doc-001",
+        "autopsy-001"
+      ]
+    },
+    {
+      "id": "doc-001",
+      "type": "document",
+      "title": "Edward's Draft Letter to the GMC",
+      "content": "Blackwood Manor\n                                        Nr. Moreton-in-Marsh\n                                        Gloucestershire GL56 ___\n\n                                        1 May 2026\n\nGeneral Medical Council\nFitness to Practise Directorate\n350 Euston Road\nLondon NW1 3JN\n\nDear Sir/Madam,\n\nI write to file a formal complaint regarding Dr. Helena Cross\n(GMC Registration: 4521876), who has served as my family\nphysician for the past fifteen years.\n\nOver the past several months, I have become aware of a pattern\nof irregular prescribing practices. Specifically, I have\nevidence that Dr. Cross has prescribed controlled substances\n— including opioid analgesics and benzodiazepines — to at\nleast fourteen patients in quantities that appear to exceed\nclinical necessity. I have obtained this information through\nconversations with mutual acquaintances who are also her\npatients, and through documents inadvertently left in my\nhome during a house call in March.\n\nI have raised my concerns with Dr. Cross privately and\nreceived assurances that her prescribing was \"within\nguidelines.\" I am not satisfied with this response.\n\nI believe a formal investigation is warranted. I am prepared\nto provide names of affected patients and copies of the\ndocuments in question.\n\nYours faithfully,\n\n[UNSIGNED — DRAFT]\n\nEdward Blackwood",
+      "displayAs": "note",
+      "discoveredBy": "Player must search Edward's study desk or ask about any documents Edward was working on. Can also be triggered by investigating Edward's recent correspondence or asking what was on his desk.",
+      "significance": "This letter is the smoking gun for motive. Edward was three days away from filing a formal complaint that would have destroyed Helena Cross's career. This letter:\n1. Establishes Helena's motive — she was facing professional ruin and criminal prosecution\n2. Proves Edward confronted Helena about the prescribing (\"raised my concerns... privately\")\n3. Was dated 1 May, three days before the murder — Helena had very little time to act\n4. Was found in the study desk — but Helena found a copy in Edward's bedroom when she went to \"check his medication\" Saturday afternoon\n\nThe critical insight: Helena found this letter at 2 PM Saturday. She switched the medication in the same visit. The letter accelerated her timeline.",
+      "redHerring": false,
+      "connectedTo": [
+        "autopsy-001",
+        "med-001",
+        "digital-001"
+      ]
+    },
+    {
+      "id": "doc-002",
+      "type": "document",
+      "title": "Edward's Will (Current Version)",
+      "content": "LAST WILL AND TESTAMENT OF EDWARD BLACKWOOD\n[SUMMARY — Key provisions]\n\nExecuted: 14 September 2023\nSolicitor: James Hargrove, Hargrove & Associates\n\nPRINCIPAL BENEFICIARIES:\n\n1. Victoria Blackwood (wife)\n   - Blackwood Manor and grounds (life interest)\n   - 60% of liquid assets and investment portfolio\n   - Personal effects as specified in Schedule A\n\n2. Thomas Blackwood (son)\n   - 30% of liquid assets and investment portfolio\n   - Art collection (full ownership)\n   - Reversionary interest in Manor upon Victoria's\n     death or remarriage\n\n3. Charitable Trust\n   - 10% of liquid assets\n   - Specific bequests to Cotswolds Heritage Foundation\n\nESTIMATED ESTATE VALUE: £8.2 million\n(excludes art collection, valued separately at approx.\n£3.5 million)\n\nNOTE: Mr. Blackwood contacted this office on 28 April 2026\nrequesting a meeting to discuss \"significant revisions.\"\nMeeting was scheduled for 8 May 2026 (Thursday following\nthe birthday weekend). No revisions were executed prior\nto death.\n\nCurrent will remains in full legal effect.",
+      "displayAs": "record",
+      "discoveredBy": "Player must ask about the will, inheritance, or Edward's estate. Can also be triggered by asking James Hargrove about his legal work for Edward.",
+      "significance": "This is primarily a red herring that establishes inheritance motives for both Victoria (60% of £8.2M) and Thomas (30% + art collection worth £3.5M). However, the critical detail is the note at the bottom: Edward was planning revisions but hadn't made them yet. This means:\n- Victoria benefits from the current will and would have been hurt by changes (motive to prevent changes)\n- Thomas benefits from the art collection — which he's been secretly selling\n- The meeting for revisions was scheduled for AFTER the birthday weekend — suggesting Edward didn't want to create a scene during the celebration\n\nThis makes Victoria and Thomas look guilty while the real killer (Helena) isn't mentioned in the will at all.",
+      "redHerring": true,
+      "connectedTo": [
+        "doc-003",
+        "phone-001"
+      ]
+    },
+    {
+      "id": "doc-003",
+      "type": "document",
+      "title": "Thomas Blackwood — Financial Records",
+      "content": "FINANCIAL BACKGROUND — THOMAS BLACKWOOD\n\nCompiled by: DS Williams, Cotswolds CID\n\nBANK RECORDS (Summary):\n- Current account balance: £2,340 (as of 3 May 2026)\n- Savings: £0\n- Monthly income (Blackwood Properties Ltd): £3,200\n- Monthly expenditure: £6,800+ (consistent overdraft)\n\nKNOWN DEBTS:\n- Meridian Capital Partners (private lending): £400,000\n  Terms: 18% interest, due 31 May 2026\n  Note: Meridian has connections to organised crime networks.\n  Two prior borrowers reported harassment/threats after\n  late payment.\n\n- Credit cards (3 accounts): £47,000 combined\n- Personal loan (Barclays): £25,000\n\nGAMBLING ACTIVITY:\n- Member of three London casinos\n- Online gambling accounts: est. £180,000 lost in past 18 months\n- Pattern: high-stakes poker, escalating bets after losses\n\nPROPERTY:\n- Flat in Kensington (mortgaged, £120,000 remaining)\n- Blackwood Properties Ltd — company has no assets, no active\n  projects, no employees besides Thomas. Appears to be a shell.\n\nNOTES:\n- Deadline for Meridian payment is 31 May — 24 days from now\n- Under current will, Thomas inherits 30% of £8.2M estate\n  (approx. £2.46M) plus art collection (£3.5M)\n- Inheritance would clear all debts with significant remainder",
+      "displayAs": "record",
+      "discoveredBy": "Player must press Thomas about his finances, investigate his background, or ask about his gambling. Can also be triggered by asking Maggie about Thomas's recent behaviour.",
+      "significance": "This makes Thomas look like the most obvious suspect — he's desperate for money, the inheritance would save him, and the deadline is imminent. However, this is a red herring. Thomas's actual strategy was to steal and sell art pieces quietly (established through Maggie's testimony and Thomas's interview). He needed the art collection intact and accessible, which required Edward alive and distracted. Killing Edward would trigger an estate inventory that would expose the stolen pieces.\n\nThe attentive player should notice: if Thomas killed Edward for the inheritance, the estate audit would immediately reveal the missing art, and Thomas would face fraud charges on top of everything else.",
+      "redHerring": true,
+      "connectedTo": [
+        "doc-002",
+        "testimony-001"
+      ]
+    },
+    {
+      "id": "forensic-001",
+      "type": "forensic",
+      "title": "Study Room Examination",
+      "content": "CRIME SCENE REPORT — THE STUDY\nBlackwood Manor, Ground Floor East Wing\n\nENTRY:\n- Door: Solid oak, single deadbolt. LOCKED from inside.\n  Key was in the lock on the interior side.\n  Door was forced open by Thomas Blackwood and Margaret Chen\n  on Sunday morning. Frame damage consistent with forced entry\n  by shoulder impact.\n\n- Windows: Two sash windows, both LATCHED from inside.\n  No signs of tampering. Paint seal unbroken on north window\n  (hasn't been opened in months).\n\nBODY POSITION:\n- Deceased found slumped in leather armchair behind desk,\n  facing the door. Position consistent with having fallen\n  asleep or lost consciousness while seated.\n\nDESK:\n- Glass of port (half-consumed, no anomalies detected in\n  residue — toxicology negative for additives)\n- Reading glasses\n- Open book (The Collector by John Fowles)\n- Several documents in desk drawers (catalogued separately)\n- Fountain pen\n\nROOM:\n- No signs of struggle or disturbance\n- Fireplace: embers cold (fire had died naturally)\n- No secondary exit or passage\n- Room temperature consistent with overnight cooling\n  (no heating after fire died)\n\nFINGERPRINTS:\n- Door handle (interior): Edward Blackwood\n- Door handle (exterior): Multiple — Victoria Blackwood,\n  Margaret Chen, Thomas Blackwood (consistent with discovery)\n- Desk surface: Edward Blackwood, Margaret Chen (cleaning)\n- Port glass: Edward Blackwood only\n- Window latches: Edward Blackwood only\n\nCONCLUSION: No evidence of forced entry or exit. Room was\nsealed from inside. Death occurred in situ. No signs of\nphysical altercation.",
+      "displayAs": "report",
+      "discoveredBy": "Available from the start — part of the initial crime scene report. Player can also request more detail by asking to examine the study.",
+      "significance": "This is the primary misdirection of the case. The locked room makes players ask \"how did the killer get in and out?\" — which is the wrong question. Nobody entered the study to kill Edward. The poison was in his medication, which he took before locking the door. The locked room is completely irrelevant to the murder method.\n\nKey details players should eventually notice:\n- The port was tested and is CLEAN — the poison wasn't in his drink\n- No signs of struggle — he died in his sleep, consistent with gradual poisoning\n- The locked door means Edward locked it himself, as was his routine\n- The real crime scene is the BEDROOM, not the study",
+      "redHerring": true,
+      "connectedTo": [
+        "autopsy-001",
+        "med-001",
+        "testimony-001"
+      ]
+    },
+    {
+      "id": "med-001",
+      "type": "forensic",
+      "title": "Edward's Medication Bottle",
+      "content": "EVIDENCE ANALYSIS — MEDICATION BOTTLE\n\nItem: Prescription medication bottle\nLocation recovered: Nightstand, master bedroom\nLabel: DIGOXIN 0.25mg — Blackwood, Edward\nPrescriber: Dr. Helena Cross\nPharmacy: Moreton-in-Marsh Chemist\nDispensed: 22 April 2026\nQty: 30 capsules (19 remaining at recovery)\n\nFORENSIC NOTES:\n- Capsules in bottle do NOT match pharmacy dispensing records\n- Pharmacy-dispensed capsules: white gelatin, machine-filled,\n  uniform weight (312mg avg)\n- Capsules in bottle: off-white gelatin, hand-filled,\n  inconsistent weight (range: 298-340mg)\n- 11 capsules replaced with non-pharmacy capsules\n- Replaced capsules contain plant-derived cardiac glycosides\n  consistent with DIGITALIS PURPUREA (common foxglove) extract\n- Concentration estimated at 8-10x therapeutic digoxin dose\n  per capsule\n\nCONCLUSION: Medication was tampered with. Eleven capsules were\nremoved and replaced with hand-filled capsules containing\nconcentrated foxglove extract. The replacement capsules are\nvisually similar but distinguishable under close inspection.",
+      "displayAs": "report",
+      "discoveredBy": "Player must ask to examine Edward's bedroom or specifically ask about his medication. Can also be triggered by asking about how Edward took his medication or what his nightly routine involved.",
+      "significance": "This is the murder weapon. Someone with access to Edward's bedroom opened the medication bottle, removed legitimate capsules, and replaced them with hand-filled capsules containing lethal foxglove extract. This proves:\n1. The murder was premeditated (capsules were prepared in advance)\n2. The killer had access to Edward's bedroom\n3. The killer had pharmaceutical knowledge (foxglove extraction, capsule preparation)\n4. The killer knew Edward's medication routine\n\nThe critical question becomes: who went to Edward's bedroom and had reason to handle his medication?",
+      "redHerring": false,
+      "connectedTo": [
+        "autopsy-001",
+        "med-002",
+        "digital-001"
+      ]
+    },
+    {
+      "id": "med-002",
+      "type": "document",
+      "title": "Pharmacy Prescription Records",
+      "content": "MORETON-IN-MARSH CHEMIST\nPRESCRIPTION DISPENSING RECORD\n\nPatient: Edward Blackwood\nDOB: 04/05/1954\nNHS No: 456 789 0123\n\nPRESCRIPTION HISTORY (Last 6 months):\n\n22 Apr 2026 — Digoxin 0.25mg, 30 capsules\n  Prescriber: Dr. Helena Cross (GMC: 4521876)\n  Manufacturer: Accord Healthcare\n  Batch: AH-DIG-2026-0441\n  Capsule spec: White gelatin, machine-filled, 312mg avg\n\n18 Mar 2026 — Digoxin 0.25mg, 30 capsules\n  Prescriber: Dr. Helena Cross\n  [Same manufacturer and batch series]\n\n15 Feb 2026 — Digoxin 0.25mg, 30 capsules\n  Prescriber: Dr. Helena Cross\n\nPHARMACIST NOTE:\nAll prescriptions dispensed per standard protocol.\nAccord Healthcare Digoxin capsules are WHITE gelatin,\nmachine-filled, with manufacturer stamp visible on\neach capsule under magnification.\n\nCapsules recovered from patient's bottle do NOT match\nAccord Healthcare specifications. They appear to be\ncompounded/hand-filled capsules of unknown origin.",
+      "displayAs": "record",
+      "discoveredBy": "Player must ask to verify the prescription, cross-reference the medication, or request pharmacy records.",
+      "significance": "The pharmacy records confirm that the capsules in Edward's bottle were NOT what was dispensed. The pharmacy provided white, machine-filled capsules from a known manufacturer. What was found in the bottle were off-white, hand-filled capsules. This proves substitution — someone opened the bottle and replaced capsules. Combined with med-001's forensic analysis, this establishes the murder method beyond doubt.",
+      "redHerring": false,
+      "connectedTo": [
+        "med-001",
+        "autopsy-001"
+      ]
+    },
+    {
+      "id": "phone-001",
+      "type": "digital",
+      "title": "Phone Records — Saturday 3 May",
+      "content": "PHONE RECORDS — SATURDAY 3 MAY 2026\nSelected lines relevant to investigation\n\nJAMES HARGROVE (mobile):\n  21:32 — Outgoing call to Hargrove & Associates (office)\n           Duration: 93 minutes\n           Connected to: David Mercer (law partner)\n  23:05 — Call ended\n  23:12 — Outgoing text to Victoria Blackwood\n           Content: \"Goodnight. We should talk tomorrow.\"\n  23:14 — Incoming text from Victoria Blackwood\n           Content: \"Agreed. Sleep well.\"\n\nEDWARD BLACKWOOD (mobile):\n  18:42 — Outgoing call to Chen & Associates (legal firm)\n           Duration: 8 minutes\n           Connected to: Sarah Chen (solicitor)\n           Note: Sarah Chen specialises in regulatory complaints\n  18:50 — Call ended\n  No further calls or texts Saturday evening.\n\nVICTORIA BLACKWOOD (mobile):\n  22:18 — Outgoing text to James Hargrove\n           Content: \"Are you still in the library?\"\n  22:19 — Incoming text from James Hargrove\n           Content: \"Yes. Come down for a moment?\"\n  22:20 — Outgoing text: \"Coming.\"\n  [Exchange correlates with Maggie's observed hallway meeting\n   at approx. 22:00-22:05]\n  23:14 — Text exchange with James (see above)\n\nTHOMAS BLACKWOOD (mobile):\n  No calls or texts Saturday evening.\n  Last activity: 16:45 — Outgoing text to unknown number\n  Content: \"Will have photos tonight. Same terms.\"\n\nHELENA CROSS (mobile):\n  No calls or texts Saturday.\n  Last activity: Friday 2 May, 19:30 — brief call to\n  her practice receptionist.\n\nRAPHAEL STONE (mobile):\n  21:15 — Outgoing text to contact listed as \"M. Torres\"\n           Content: \"Monday confirmed. Early flight.\"\n  21:18 — Incoming text from M. Torres\n           Content: \"Apartment ready. Keys at reception.\"",
+      "displayAs": "record",
+      "discoveredBy": "Player must request phone records, ask about communications that evening, or press James about his phone call alibi.",
+      "significance": "Multiple threads:\n1. **James's alibi is confirmed** — 93-minute call to his law partner, verifiable\n2. **Victoria-James texts** corroborate the hallway meeting Maggie witnessed — affair evidence\n3. **Edward called a regulatory solicitor** at 6:42 PM — he was preparing the GMC complaint. This was AFTER Helena switched the medication at 2 PM.\n4. **Thomas texted someone about \"photos\"** — connects to his art theft scheme\n5. **Helena had NO phone activity Saturday** — she was deliberately keeping no digital footprint\n6. **Raphael was confirming his escape** — Buenos Aires flight, apartment arranged\n\nThe critical detail: Helena's phone silence. Everyone else was communicating. Helena was operating in deliberate radio silence on the day she committed murder.",
+      "redHerring": false,
+      "connectedTo": [
+        "doc-001",
+        "testimony-001",
+        "physical-002"
+      ]
+    },
+    {
+      "id": "physical-001",
+      "type": "physical",
+      "title": "Dr. Cross's Medical Bag — Contents",
+      "content": "EVIDENCE INVENTORY — DR. HELENA CROSS'S MEDICAL BAG\n\nItem: Brown leather medical bag (Gladstone style)\nLocation recovered: Guest bedroom, bedside table\n\nCONTENTS:\nStandard medical supplies:\n  - Stethoscope (Littmann Classic III)\n  - Blood pressure cuff (manual)\n  - Penlight\n  - Prescription pad (blank, 12 sheets)\n  - Various standard medications (paracetamol, antihistamines,\n    bandages, antiseptic)\n\nItems of interest:\n  - Small amber glass bottle, unlabelled\n    Contents: Concentrated liquid, dark green-brown\n    Lab analysis: DIGITALIS PURPUREA EXTRACT (foxglove)\n    Concentration: Approximately 40x therapeutic digoxin\n    equivalent per mL\n    Volume: ~15 mL remaining (bottle capacity 30 mL,\n    approximately half used)\n\n  - Plastic bag containing 8 empty Size 0 gelatin capsules\n    Matching the replacement capsules found in Edward's\n    medication bottle (med-001)\n\n  - Small metal capsule-filling tray\n    Residue consistent with foxglove extract\n\nFINGERPRINTS:\n  - All items: Dr. Helena Cross (sole contributor)\n  - No other prints detected\n\nNOTE: Dr. Cross stated the bag contained \"standard supplies\nfor house calls.\" She did not volunteer the presence of the\nunlabelled bottle or capsule materials.",
+      "displayAs": "report",
+      "discoveredBy": "Player must request to search Helena's belongings or specifically ask about her medical bag. Typically triggered after establishing suspicion through other evidence.",
+      "significance": "The murder kit. Helena brought the foxglove extract and capsule-filling equipment to the manor. This proves:\n1. **Premeditation beyond doubt** — she prepared and transported the murder weapon\n2. **The remaining extract** — half the bottle was used, consistent with filling 11 capsules\n3. **The empty capsules match** — same size and type as the replacements in Edward's bottle\n4. **She kept the evidence** — either confidence that the death would pass as natural, or she hadn't had a chance to dispose of it\n5. **She lied about the bag's contents** — she claimed \"standard supplies,\" omitting the foxglove and capsule materials",
+      "redHerring": false,
+      "connectedTo": [
+        "med-001",
+        "digital-001",
+        "autopsy-001"
+      ]
+    },
+    {
+      "id": "physical-002",
+      "type": "digital",
+      "title": "Raphael Stone — Flight Booking",
+      "content": "FLIGHT BOOKING CONFIRMATION\n\nBooking Ref: XKRP47\nPassenger: STONE, RAPHAEL\nRoute: London Heathrow (LHR) → Buenos Aires Ezeiza (EZE)\nDate: Monday 5 May 2026\nFlight: BA0245\nDeparture: 06:15\nClass: Business\nTicket type: ONE-WAY\n\nBooked: 28 April 2026 (5 days before the murder)\nPayment: Visa ending 8821\nAmount: £3,240.00\n\n---\n\nHOTEL RESERVATION\n\nHotel: Palacio Duhau — Park Hyatt Buenos Aires\nGuest: Raphael Stone\nCheck-in: 5 May 2026\nCheck-out: OPEN-ENDED\nRoom: Suite, prepaid 14 nights\nAmount: $8,400 USD\n\n---\n\nADDITIONAL:\n- Booking was made from Raphael Stone's personal laptop\n- Same day as Helena Cross's foxglove research (28 April)\n  — coincidence, not coordination\n- Flight departure was 06:15 Monday morning — he planned\n  to leave the manor Sunday evening",
+      "displayAs": "record",
+      "discoveredBy": "Player must investigate Raphael's background, search his room, or press him about his plans after the weekend. Can also be triggered by examining his phone records (the \"Monday confirmed\" text).",
+      "significance": "Raphael was fleeing, not fighting. This evidence makes him look extremely suspicious — a one-way ticket to South America booked five days before a murder looks like a getaway plan. But the reality is:\n1. **He booked it before the murder** — he was planning to flee the forgery scandal, not a killing\n2. **The flight was Monday morning** — he planned to leave the day after the party, not sneak away\n3. **Open-ended hotel stay** — he was running away to start over, not laying low temporarily\n4. **He wasn't fleeing Edward's murder, he was fleeing Edward's exposure** — the forgery discovery was the trigger\n\nThe attentive player should notice: if Raphael killed Edward, why would he book a flight BEFORE the murder and wait until Monday? A killer would flee immediately, not spend another 36 hours at the crime scene.",
+      "redHerring": true,
+      "connectedTo": [
+        "phone-001",
+        "doc-001"
+      ]
+    },
+    {
+      "id": "testimony-001",
+      "type": "testimony",
+      "title": "Staff Observations — Saturday 3 May",
+      "content": "COMPILED STAFF STATEMENTS — SATURDAY 3 MAY 2026\n\nMARGARET CHEN (Head Housekeeper):\n\"Saturday was a normal day for a house party. Breakfast\nserved at 8:30. Mr. Stone began his appraisal of the\ncollection at 10:00. I noticed Mr. Blackwood and Mr. Stone\nhad a heated discussion in the gallery around 11:30 — I\ncould hear raised voices from the hallway but couldn't make\nout the words.\n\nAt approximately 2:00 PM, I saw Dr. Cross going upstairs\ntoward the family bedrooms. She came back down around 2:45.\nShe seemed... preoccupied. Different from her usual self.\n\nAt 5:00 PM, I found Mr. Thomas near the art storage room\nin the east wing. He said he was 'just looking around.' I\nmentioned it to Mr. Blackwood later — he didn't seem\nconcerned.\n\nDinner was served at 7:00. Mr. Blackwood gave a speech about\nhonesty and debts. The atmosphere was uncomfortable.\n\nI brought Mr. Blackwood his port to the study at 10:30, as\nI do every evening. He thanked me. I heard him lock the door\nbehind me — that was his routine. He always locked it.\n\nI retired to my quarters shortly after.\"\n\n---\n\nSARAH MILLS (Kitchen Staff):\n\"I served dinner from 7:00 to about 8:30. Nothing unusual\nabout the food or drink — everything was prepared per Mr.\nBlackwood's usual preferences. Dr. Cross complimented the\nlamb. Mr. Thomas had quite a lot of wine. Mrs. Blackwood\nbarely ate.\n\nI cleaned the kitchen until about 10:00 PM and went to\nmy room above the garage. Didn't hear anything overnight.\"\n\n---\n\nDAVID OKAFOR (Groundskeeper):\n\"I wasn't in the house Saturday evening. I secured the\ngrounds at 6:00 PM and went home. Came back Sunday morning\nat 7:00. The police were already being called by the time\nI arrived.\"",
+      "displayAs": "transcript",
+      "discoveredBy": "Player must interview Maggie Chen or request staff statements. Can also be triggered by asking about household movements on Saturday.",
+      "significance": "Maggie's testimony is the most critical witness statement in the case:\n1. **Helena went to the bedrooms at 2:00 PM and returned at 2:45** — this is when the medication was switched. Maggie is the only person who observed this.\n2. **Helena seemed \"preoccupied\" after returning** — she had just found the GMC letter and committed to murder\n3. **Raphael and Edward argued at 11:30** — establishes the forgery confrontation\n4. **Thomas was near the art storage at 5:00** — connects to his theft scheme\n5. **Edward's \"honesty and debts\" speech** — he was indirectly signalling to multiple people\n6. **Edward locked the door himself** — confirms the locked room is not a mystery\n\nThe player should notice that Maggie omits certain observations (the Victoria-James hallway meeting) — she reveals these only under pressure.",
+      "redHerring": false,
+      "connectedTo": [
+        "med-001",
+        "doc-001",
+        "forensic-001",
+        "doc-003"
+      ]
+    }
+  ],
+  "locations": [
+    {
+      "name": "The Dining Room",
+      "description": "A grand room with a long walnut table set for eight but laid for six that Saturday night. Crystal chandeliers cast warm light on white linen and silverware. The walls hold portraits of three generations of Blackwoods — Edward's father, his first wife Lin, and a young Thomas. Victoria's portrait is noticeably absent. The wine was a 2018 Barolo, chosen by Edward. Candelabras still hold stumps of burned-down tapers. The atmosphere at dinner was formally pleasant in the way that only deeply uncomfortable gatherings can be.",
+      "availableEvidence": [
+        "testimony-001"
+      ],
+      "atmosphere": "Chandelier and candelabra — warm, golden, flattering. Designed to make people look good while they lie.. Clinking crystal, strained laughter, the scrape of silverware. The kind of silence between courses that's louder than conversation.. Roasted lamb, Barolo, beeswax candles, old wood.. Civilised hostility. Everyone performing normalcy. The birthday of a man surrounded by people who need things from him."
+    },
+    {
+      "name": "Edward's Bedroom",
+      "description": "The master bedroom on the first floor — large, traditional, with heavy oak furniture that's been in the family for generations. A four-poster bed with dark blue hangings, a writing desk by the window, and a nightstand with a reading lamp, water carafe, and the medication bottle that killed him. The room is immaculately maintained by Maggie — nothing out of place, everything dusted, the bed made with hospital corners. It doesn't feel lived in so much as curated. This is the actual crime scene, though it doesn't look like one.",
+      "availableEvidence": [
+        "med-001",
+        "doc-001"
+      ],
+      "atmosphere": "Heavy curtains keep the room dim even during the day. A brass reading lamp on the nightstand. Afternoon light through half-open curtains would have illuminated the desk where Helena found the letter.. Quiet. The tick of a mantel clock. Floorboards creak underfoot — especially near the door.. Lavender sachets in the drawers (Maggie's touch), old oak furniture, a faint trace of Edward's aftershave.. Private. Intimate in a way the public rooms aren't. The nightstand medication bottle is ordinary, domestic, invisible — which is exactly why it was the perfect murder weapon."
+    },
+    {
+      "name": "The Kitchen & Servants' Quarters",
+      "description": "A large, stone-floored kitchen in the basement level of the manor — the working heart of the house, connected to the rest of the building by a narrow staircase and the servants' corridor. Copper pots hang from ceiling racks. An Aga stove dominates one wall. Maggie's quarters are through a door at the back — a small, tidy sitting room and bedroom that she's occupied for thirty years. The servants' corridor is the key feature: a narrow passage that runs behind the main hallway walls, with discreet viewing points that allow staff to monitor the house without being seen. Maggie knows every sightline.",
+      "availableEvidence": [
+        "testimony-001"
+      ],
+      "atmosphere": "Fluorescent overhead mixed with warm light from the Aga. The corridor is dim — lit by small wall sconces.. The hum of the refrigerator. Distant footsteps from upstairs, transmitted through the old floorboards. The corridor amplifies sound from the main hallway.. Residual cooking smells (lamb, herbs, bread). Cleaning products. Tea.. Functional, warm, and deceptively transparent. This is where the truth lives — observed by someone everyone overlooks."
+    },
+    {
+      "name": "The Library",
+      "description": "A two-storey room lined with leather-bound books, most unread for decades. Deep wingback chairs, a drinks cabinet, and a fireplace that crackles on cold evenings. This is where James Hargrove retreated after dinner to make his 90-minute phone call — a fact corroborated by phone records but complicated by the hallway meeting with Victoria at approximately 10:00 PM. The library connects to the main hallway via a heavy door that doesn't close properly — conversation carries.",
+      "availableEvidence": [
+        "phone-001"
+      ],
+      "atmosphere": "Warm. Table lamps with green glass shades. The fireplace was lit but burned low by the time James arrived.. The creak of old shelving. Wind against the windows. The distant sound of the grandfather clock in the study.. Old paper, leather, whisky, wood smoke.. A retreat. The library feels removed from the house's tensions — which is exactly why James chose it. A place to hide in plain sight."
+    },
+    {
+      "name": "The Study",
+      "description": "Edward's private sanctuary — a wood-panelled room in the east wing with floor-to-ceiling bookshelves, a mahogany desk facing the door, and two tall sash windows overlooking the rear garden. The room smells of old leather, port wine, and cold ash from a fireplace that died hours ago. A leather armchair behind the desk is where Edward was found, slumped forward as though he'd fallen asleep and never woken up. The door frame shows fresh splintering where Thomas shouldered it open. A half-finished glass of port sits on the desk beside a closed copy of The Collector by John Fowles.",
+      "availableEvidence": [
+        "forensic-001",
+        "doc-001"
+      ],
+      "atmosphere": "Dim. Heavy curtains half-drawn. Morning light filtering through dusty windows.. Silent. The grandfather clock in the corner has stopped — Edward wound it weekly, and Sunday was winding day.. Leather, port wine residue, cold fireplace ash. Faintly musty.. A room that feels like it's holding its breath. Everything in its place except the man who arranged it all."
+    }
+  ],
+  "redHerrings": [
+    {
+      "description": "Victoria's inheritance",
+      "whyMisleading": "She killed for the money",
+      "actualExplanation": "She needed Edward alive — the prenup renegotiation was her real play"
+    },
+    {
+      "description": "Thomas's gambling debts",
+      "whyMisleading": "Classic inheritance motive",
+      "actualExplanation": "He was stealing small art pieces to pay debts, didn't need Edward dead"
+    },
+    {
+      "description": "The locked study door",
+      "whyMisleading": "Impossible murder / someone has a key",
+      "actualExplanation": "Edward locked it himself every night. The poison was in his medication, not the room."
+    },
+    {
+      "description": "Raphael's forgeries",
+      "whyMisleading": "Edward was going to expose him, Raphael silenced him",
+      "actualExplanation": "Raphael was planning to flee the country Monday, not commit murder"
+    },
+    {
+      "description": "James's phone call",
+      "whyMisleading": "Suspicious absence during the evening",
+      "actualExplanation": "Genuinely on a work call — confirmed by phone records and his law partner"
+    },
+    {
+      "description": "Victoria & James in the hallway",
+      "whyMisleading": "Conspiring to murder Edward",
+      "actualExplanation": "Discussing their affair and whether Edward suspected"
+    }
+  ],
+  "hints": [
+    {
+      "trigger": "request",
+      "content": "Focus less on who entered the study and more on what Edward consumed before he locked that door.",
+      "costPoints": 50
+    },
+    {
+      "trigger": "request",
+      "content": "Someone at that gathering had medical expertise and a very specific reason to fear Edward.",
+      "costPoints": 50
+    },
+    {
+      "trigger": "request",
+      "content": "The medication bottle in Edward's bedroom tells a different story than the pharmacy records.",
+      "costPoints": 50
+    }
+  ],
+  "narrative": {
+    "opening": "Lord Edward Blackwood, 72, retired industrialist and art collector, was found dead in his locked study on Sunday morning during his birthday weekend at Blackwood Manor. The door was locked from the inside. The window was latched. His family physician initially declared it a heart attack — Edward had a known cardiac condition. But the toxicology report just came back: digitalis poisoning. Someone at that dinner table killed him, and they made it look like his own heart gave out.",
+    "aiPersonality": "You are Inspector Marsh — a dry, methodical detective from the local constabulary who's been called in after the toxicology results came back. You speak with understated British formality. You present evidence as it becomes relevant, never before. You're skeptical of easy answers and will push back gently if the player jumps to conclusions. You have a habit of noting small details that seem insignificant. You treat every suspect as potentially guilty until proven otherwise. You never reveal the solution — you guide the player to find it.",
+    "revealScript": "The study door was never the puzzle. It was a distraction — a locked room that made everyone ask the wrong question.\n\nDr. Helena Cross had been Edward's physician for fifteen years. She knew his body better than anyone alive. She knew his heart condition, his medication schedule, his habit of retiring to the study with a glass of port and locking the door behind him. She knew that a man on digitalis for his heart was the perfect victim for a digitalis poisoning — because who would question the levels?\n\nSaturday afternoon, while the household buzzed with birthday preparations, Helena walked into Edward's bedroom under the pretense of a routine check-up. She'd done it hundreds of times. No one thought twice. But this time, she opened the nightstand drawer, removed his medication bottle, and replaced eleven capsules with her own — hand-filled with concentrated foxglove extract she'd prepared from plants in her own garden.\n\nShe found the letter on his desk. The draft to the General Medical Council. Her name, underlined. Fourteen counts of over-prescribing. That letter would have destroyed everything she'd built. Her practice. Her reputation. Her freedom.\n\nEdward took his evening dose at 10:30, as he always did. The concentrated foxglove began its work slowly — a creeping arrhythmia that would have felt, at first, like the familiar flutter of his existing condition. By midnight, his heart was in crisis. By 2 AM, it had stopped. He died in his chair, the door locked, his port glass half-finished, surrounded by the art collection that had been his true love.\n\nWhen Helena examined the body the next morning, she knew exactly what she would find. She declared cardiac arrest without hesitation — because that's what it was. She just neglected to mention that she'd caused it.\n\nThe others? They were all guilty of something. Victoria was betraying her husband with his own lawyer. Thomas was slowly emptying the art collection to feed his gambling habit. James was skimming fees and sleeping with his client's wife. Raphael had sold Edward a forgery worth £200,000 and was about to disappear. Maggie had been hiding her true identity for thirty years. Edward knew about all of it. He collected their secrets like he collected his paintings — carefully, possessively, for leverage.\n\nBut only Helena had both the knowledge and the desperation to act. Only she understood that the difference between medicine and murder is measured in milligrams."
+  }
+}

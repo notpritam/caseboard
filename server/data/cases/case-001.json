@@ -1,0 +1,275 @@
+{
+  "id": "case-001",
+  "title": "The Last Toast",
+  "type": "crime",
+  "difficulty": 2,
+  "estimatedTime": "30min",
+  "setting": {
+    "location": "The Amber Room — a private dining club in downtown, reserved for a reunion dinner",
+    "timePeriod": "Present day, Saturday evening",
+    "atmosphere": "Upscale, intimate, tension beneath politeness. Five old college friends reuniting after a decade. Dim lighting, expensive wine, old grudges."
+  },
+  "solution": {
+    "culprit": "Diana Voss",
+    "motive": "Julian had discovered Diana embezzled $2.3 million from their shared investment fund and was going to expose her at the dinner. She poisoned his wine to silence him before he could reveal the evidence.",
+    "method": "Diana slipped concentrated potassium cyanide into Julian's wine glass during the toast, using a dissolvable capsule hidden under her ring. The poison acted within minutes. She chose the moment everyone raised their glasses — all eyes were on Julian as he gave the toast, not on their own glasses.",
+    "timeline": [
+      {"time": "6:30 PM", "actor": "All five", "event": "Arrive at The Amber Room. Greetings, small talk, seating."},
+      {"time": "6:45 PM", "actor": "Julian", "event": "Excuses himself to the restroom. Actually makes a phone call to his lawyer confirming he'll file the fraud report Monday."},
+      {"time": "6:50 PM", "actor": "Diana", "event": "Notices Julian's phone on the table briefly shows a notification from 'Atty. Chen' before locking. She realizes he's moved up his timeline."},
+      {"time": "7:00 PM", "actor": "All", "event": "Dinner is served. Wine is poured by the sommelier — a 2015 Barolo."},
+      {"time": "7:15 PM", "actor": "Julian", "event": "Stands to give a toast. 'To old friends and honest dealings.' Diana reads this as a direct threat."},
+      {"time": "7:15 PM", "actor": "Diana", "event": "While everyone watches Julian stand and raise his glass, Diana palms the capsule from under her ring into Julian's glass. It dissolves in seconds."},
+      {"time": "7:16 PM", "actor": "Julian", "event": "Drinks from his glass. Sits down. Continues eating."},
+      {"time": "7:22 PM", "actor": "Julian", "event": "Complains of feeling unwell. Loosens collar. Skin becomes flushed."},
+      {"time": "7:25 PM", "actor": "Julian", "event": "Collapses at the table. Dead within two minutes."},
+      {"time": "7:27 PM", "actor": "Marcus", "event": "Calls 911. The room is sealed by restaurant staff until police arrive."}
+    ],
+    "keyEvidence": ["forensic-wine", "phone-records", "ring-residue", "fund-audit"]
+  },
+  "suspects": [
+    {
+      "name": "Diana Voss",
+      "role": "Investment fund manager, Julian's former business partner",
+      "description": "Polished, controlled, always the smartest person in the room. Runs a boutique investment firm. She and Julian co-managed a fund in their 20s before she bought him out. Elegant, mid-30s, expensive taste.",
+      "appearance": "Tall, sharp features, dark hair in a low bun. Black sheath dress, silver ring on right hand. Composed posture.",
+      "alibi": "Says she was seated directly across from Julian and never left her chair. Claims she was drinking from her own glass the entire time and didn't touch Julian's.",
+      "alibiTruth": "She did stay seated, but she reached across the table to 'clink glasses' with Julian during the toast — this is when she dropped the capsule. The reach was natural and no one questioned it.",
+      "motive": "Julian discovered her embezzlement and was days away from filing a fraud report.",
+      "secrets": ["Embezzled $2.3M from the shared fund", "Has been hiding mounting debts behind her polished image", "The ring was custom-made with a hidden compartment — purchased three weeks before the dinner"],
+      "personality": "Calm under pressure. Deflects with charm and counter-questions. When cornered, becomes coldly logical rather than emotional. Never raises her voice.",
+      "tellSigns": ["Touches her ring when discussing the fund or money", "Over-explains her seating position", "Redirects attention to Marcus's temper or Priya's grievance against Julian"]
+    },
+    {
+      "name": "Marcus Hale",
+      "role": "Former college roommate, now a struggling restaurant owner",
+      "description": "Big personality, loud, emotional. Runs a failing gastropub. Borrowed money from Julian two years ago and can't pay it back. Hot-tempered but fundamentally decent.",
+      "appearance": "Stocky, reddish beard, rumpled blazer over a band t-shirt. Animated gestures.",
+      "alibi": "Says he was arguing with the sommelier about the wine selection for five minutes before the toast and wasn't paying attention to the table.",
+      "alibiTruth": "He was indeed arguing with the sommelier, but it was only about two minutes, not five. He was back at the table before the toast. He's inflating the time because he's afraid his proximity makes him look guilty.",
+      "motive": "Owed Julian $85,000 and Julian had started pressing for repayment.",
+      "secrets": ["His restaurant is three months from bankruptcy", "He asked Julian for more money that evening and was refused", "He punched a wall in the restroom after being refused — his knuckles are bruised"],
+      "personality": "Defensive, emotional, talks too much when nervous. Volunteers information nobody asked for. Gets louder when he feels accused.",
+      "tellSigns": ["Gets red-faced when money is mentioned", "Keeps bringing up how much he liked Julian unprompted", "Fidgets with his bruised knuckles"]
+    },
+    {
+      "name": "Priya Sharma",
+      "role": "Tech entrepreneur, Julian's ex-girlfriend",
+      "description": "Quiet intensity. Built a successful AI startup. She and Julian dated for three years in college and the breakup was messy. She's moved on professionally but carries resentment.",
+      "appearance": "Petite, dark eyes, minimal jewelry. Navy blazer, hair loose. Watches everything.",
+      "alibi": "Says she was taking a work call in the hallway during the toast and only returned when she heard the commotion.",
+      "alibiTruth": "She did step out for a call, but it ended before the toast. She was standing in the doorway watching when Julian gave his toast. She saw everyone raise their glasses but couldn't see the table surface from her angle.",
+      "motive": "Julian stole her startup idea in college and built his first company from it. She never got credit.",
+      "secrets": ["She's been building a legal case against Julian for IP theft", "Her call was with a lawyer, not a work colleague", "She was actually watching the toast from the doorway — she lied about not being present"],
+      "personality": "Measured, observant, chooses words carefully. Gives precise answers. Shows flashes of old anger when Julian's character is discussed.",
+      "tellSigns": ["Pauses slightly too long before answering questions about where she was standing", "Deflects questions about the call by saying it was 'confidential'", "Gets sharper when someone defends Julian"]
+    },
+    {
+      "name": "Leo Chen",
+      "role": "Doctor, the group's peacemaker",
+      "description": "Gentle, thoughtful, always mediating. Emergency room physician. Genuinely liked by everyone. Was closest to Julian but also close to Diana.",
+      "appearance": "Lean, glasses, neat button-down rolled at sleeves. Calm demeanor even in crisis.",
+      "alibi": "Says he was seated next to Julian and noticed nothing unusual until Julian complained of feeling ill. He performed CPR and tried to save him.",
+      "alibiTruth": "This is true. Leo was genuinely trying to save Julian. He's the one who first suspected poisoning based on the symptoms — the rapid onset, the flushed skin, the bitter almond smell — but he's hesitant to say so because he doesn't want to accuse anyone.",
+      "motive": null,
+      "secrets": ["He noticed the bitter almond smell (cyanide indicator) but hasn't told the police yet because he's processing the implications", "He knew about Julian's plan to expose Diana — Julian told him in confidence a week ago", "He feels guilty for not warning Diana or trying to mediate"],
+      "personality": "Honest, empathetic, hates conflict. Will share information if asked directly but doesn't volunteer accusations. Speaks about medical details with clinical precision.",
+      "tellSigns": ["Becomes very still when asked about the smell or symptoms", "Avoids eye contact when Diana is mentioned in connection with motive", "Uses medical jargon as a shield when emotional topics come up"]
+    },
+    {
+      "name": "Julian Cross",
+      "role": "The victim — venture capitalist, host of the reunion",
+      "description": "Charismatic, ambitious, complicated. Made a fortune in tech investing. Generous with money but careless with people. Organized this reunion with an ulterior motive — he wanted witnesses when he confronted Diana.",
+      "appearance": "Tall, well-dressed, confident posture even in death. Expensive watch, monogrammed cufflinks.",
+      "alibi": "N/A — he's the victim.",
+      "alibiTruth": "N/A",
+      "motive": null,
+      "secrets": ["Organized the dinner specifically to confront Diana about the embezzlement", "His toast — 'to honest dealings' — was a deliberate provocation", "He had a USB drive with financial evidence in his jacket pocket"],
+      "personality": "N/A — deceased. Others describe him as magnetic but sometimes cruel, generous but transactional.",
+      "tellSigns": []
+    }
+  ],
+  "evidence": [
+    {
+      "id": "forensic-wine",
+      "type": "forensic",
+      "title": "Toxicology Report — Wine Glass Analysis",
+      "content": "FORENSIC ANALYSIS REPORT\nCase #2024-1847\n\nSample: Red wine from victim's glass (Glass #3, seat position C)\nSubstance detected: Potassium cyanide (KCN)\nConcentration: 340mg — approximately 3x the lethal dose\nDelivery method: Dissolved compound, consistent with a fast-dissolving capsule rather than direct powder (no granular residue detected)\nNote: No traces found in the wine bottle or any other glass at the table.\n\nConclusion: Poison was introduced directly into the victim's glass, not into the shared bottle. Method suggests premeditation — the capsule format indicates advance preparation.",
+      "displayAs": "report",
+      "discoveredBy": "Player asks about the wine, forensics, toxicology, or how Julian was poisoned",
+      "significance": "Proves the poison was in Julian's glass specifically, delivered via capsule (premeditated), ruling out the bottle being tampered with",
+      "redHerring": false,
+      "connectedTo": ["ring-residue", "seating-chart"]
+    },
+    {
+      "id": "seating-chart",
+      "type": "physical",
+      "title": "Seating Arrangement — The Amber Room",
+      "content": "TABLE LAYOUT (Round table, 5 seats)\n\nSeat A: Marcus Hale (facing entrance)\nSeat B: Leo Chen (Julian's right)\nSeat C: Julian Cross (host, facing window)\nSeat D: Diana Voss (directly across from Julian)\nSeat E: Priya Sharma (Julian's left, nearest to hallway door)\n\nSommelier station: behind Seat A\nRestroom hallway: through door near Seat E\n\nNote: Diana (Seat D) was directly across from Julian (Seat C). To clink glasses during a toast, she would need to reach across the center of the table.",
+      "displayAs": "map",
+      "discoveredBy": "Player asks about seating, table layout, or who was sitting where",
+      "significance": "Shows Diana was positioned directly across from Julian — the reach to clink glasses is the cover for dropping the capsule",
+      "redHerring": false,
+      "connectedTo": ["forensic-wine", "witness-sommelier"]
+    },
+    {
+      "id": "phone-records",
+      "type": "digital",
+      "title": "Julian Cross — Phone Records (Last 48 Hours)",
+      "content": "PHONE LOG — Julian Cross\n\nFriday 4:12 PM — Outgoing call to Chen & Associates Law (4 min)\nFriday 4:30 PM — Outgoing call to Leo Chen (12 min)\nFriday 6:00 PM — Text to Diana Voss: \"Looking forward to tomorrow. We have a lot to catch up on.\"\nFriday 6:02 PM — Diana Voss reply: \"Wouldn't miss it for the world.\"\nSaturday 6:45 PM — Outgoing call to Chen & Associates Law (2 min) [during dinner, from restroom]\nSaturday 6:47 PM — Incoming notification: \"Atty. Chen — Filing confirmed for Monday AM\"\n\nNote: Chen & Associates specializes in financial fraud litigation.",
+      "displayAs": "record",
+      "discoveredBy": "Player asks about Julian's phone, recent calls, or communication history",
+      "significance": "Shows Julian was preparing a fraud filing with a lawyer, called from the dinner itself, and that Diana could have seen the notification",
+      "redHerring": false,
+      "connectedTo": ["fund-audit", "usb-drive"]
+    },
+    {
+      "id": "ring-residue",
+      "type": "forensic",
+      "title": "Forensic Analysis — Diana Voss's Ring",
+      "content": "FORENSIC ANALYSIS — Personal Effects\nItem: Silver cocktail ring, right hand, ring finger\nOwner: Diana Voss\n\nFindings:\n- Ring has an unusual construction: the setting stone (onyx) sits on a small hinged compartment\n- Compartment interior shows trace residue consistent with potassium cyanide\n- Residue pattern suggests a small capsule was stored inside and recently removed\n- Ring was custom-manufactured — jeweler identified as Berkov & Sons, purchased 3 weeks prior to the event\n\nNote: Subject claimed the ring was a gift from her mother. Jeweler records show it was purchased by D. Voss personally, paid in cash.",
+      "displayAs": "report",
+      "discoveredBy": "Player specifically asks about Diana's ring, her jewelry, or requests forensic analysis of suspects' personal items",
+      "significance": "Directly links Diana to the murder weapon delivery mechanism. The custom compartment, recent purchase, and cyanide residue are conclusive.",
+      "redHerring": false,
+      "connectedTo": ["forensic-wine"]
+    },
+    {
+      "id": "fund-audit",
+      "type": "document",
+      "title": "Internal Audit — Voss-Cross Capital Fund",
+      "content": "CONFIDENTIAL — FINANCIAL AUDIT SUMMARY\nPrepared for: Julian Cross\nPrepared by: Morrison & Kwan, Forensic Accountants\n\nSubject: Voss-Cross Capital Fund (2018-2023)\n\nFindings:\n- 14 transactions totaling $2,312,000 were redirected to accounts controlled by Diana Voss\n- Transactions were disguised as management fees and performance bonuses\n- Pattern began in 2019, escalated significantly in 2022\n- Fund investors were never notified of fee structure changes\n- Ms. Voss's personal accounts show corresponding deposits within 48 hours of each fund withdrawal\n\nRecommendation: Immediate referral to securities regulators. Evidence sufficient for criminal fraud charges.",
+      "displayAs": "report",
+      "discoveredBy": "Player asks about Julian and Diana's business history, the fund, financial records, or the contents of the USB drive",
+      "significance": "Establishes Diana's motive — Julian had proof of her embezzlement and was going to expose her",
+      "redHerring": false,
+      "connectedTo": ["phone-records", "usb-drive"]
+    },
+    {
+      "id": "usb-drive",
+      "type": "physical",
+      "title": "USB Drive Found in Victim's Jacket",
+      "content": "EVIDENCE LOG — Item #7\nDescription: 32GB USB flash drive, black, found in interior breast pocket of victim's jacket\n\nContents:\n- Morrison_Kwan_Audit_Final.pdf (the fund audit report)\n- Transaction_Records_2019_2023.xlsx (detailed spreadsheets)\n- Email chain: Julian to Atty. Chen — Subject: \"Filing timeline\"\n- Draft letter addressed to fund investors disclosing the embezzlement\n\nNote: The draft letter was dated for Monday — two days after the dinner.",
+      "displayAs": "note",
+      "discoveredBy": "Player asks to examine Julian's belongings, jacket, pockets, or personal effects",
+      "significance": "Julian brought the evidence to the dinner — he was planning to confront Diana. The Monday date shows urgency.",
+      "redHerring": false,
+      "connectedTo": ["fund-audit", "phone-records"]
+    },
+    {
+      "id": "witness-sommelier",
+      "type": "testimony",
+      "title": "Witness Statement — Henri (Sommelier)",
+      "content": "WITNESS STATEMENT\nName: Henri Beaumont, Sommelier, The Amber Room\n\nQ: Describe the toast.\nA: The host, Mr. Cross, stood and raised his glass. He said something about honest dealings. Everyone raised their glasses. The woman across from him — dark hair, black dress — she leaned forward to clink her glass with his. She had to reach quite far across the table. I remember because I thought she might knock over the candle.\n\nQ: Did you see her touch his glass?\nA: Their glasses clinked, yes. That's normal during a toast. I didn't see anything unusual about it. Although... she used her right hand to clink, and she's right-handed. Most people hold their glass in their dominant hand and clink with it. She was holding her glass in her left and reaching with her right. I only thought about that afterward.\n\nQ: Did you notice anything about her ring?\nA: She had a large silver ring. I noticed because it clicked against the glass when they clinked.",
+      "displayAs": "transcript",
+      "discoveredBy": "Player asks to interview the sommelier, staff, or witnesses who served the table",
+      "significance": "Henri noticed Diana reached with her RIGHT hand (ring hand) to clink glasses — the hand with the capsule compartment ring. She held her own glass in her left.",
+      "redHerring": false,
+      "connectedTo": ["ring-residue", "seating-chart"]
+    },
+    {
+      "id": "marcus-knuckles",
+      "type": "physical",
+      "title": "Observation — Marcus Hale's Bruised Knuckles",
+      "content": "Marcus Hale has visible bruising on the knuckles of his right hand. The bruises appear fresh — purple-red coloring consistent with an impact injury within the last few hours.\n\nWhen asked, Marcus claims he \"slammed his hand in his car door\" arriving at the restaurant.\n\nNote: Restaurant restroom inspection reveals a fresh dent in the drywall near the paper towel dispenser, consistent with a punch. Located in the men's restroom.",
+      "displayAs": "note",
+      "discoveredBy": "Player notices Marcus's hands, asks about injuries, or examines the restroom",
+      "significance": "Red herring — Marcus punched the wall after Julian refused to lend him more money. Looks violent but is unrelated to the murder.",
+      "redHerring": true,
+      "connectedTo": []
+    },
+    {
+      "id": "priya-doorway",
+      "type": "testimony",
+      "title": "Security Camera — Hallway Outside Dining Room",
+      "content": "SECURITY FOOTAGE SUMMARY\nCamera: Hallway B, outside The Amber Room private dining entrance\n\nTimestamp 7:10 PM: Priya Sharma exits dining room, phone to ear\nTimestamp 7:13 PM: Call appears to end (phone lowered)\nTimestamp 7:14 PM: Sharma remains in hallway, moves to stand in doorway. She is visible watching the dining room interior.\nTimestamp 7:16 PM: Toast occurs (visible through doorway — figures raising glasses)\nTimestamp 7:22 PM: Commotion inside. Sharma re-enters quickly.\n\nNote: Sharma claimed she returned only when she heard the commotion. Footage shows she was watching from the doorway for approximately 2 minutes before Julian collapsed.",
+      "displayAs": "record",
+      "discoveredBy": "Player asks about security cameras, hallway footage, or Priya's movements",
+      "significance": "Proves Priya lied about not being present during the toast. She was watching from the doorway. But this also means she might have seen something useful — she's a witness, not a suspect.",
+      "redHerring": false,
+      "connectedTo": ["priya-lawyer"]
+    },
+    {
+      "id": "priya-lawyer",
+      "type": "digital",
+      "title": "Priya Sharma — Call Log",
+      "content": "PHONE LOG — Priya Sharma (relevant entries)\n\nSaturday 7:10 PM — Outgoing call to Redwood IP Law (3 min)\n\nNote: Redwood IP Law specializes in intellectual property disputes and patent litigation. Priya has an active case file with them regarding a software patent dispute.",
+      "displayAs": "record",
+      "discoveredBy": "Player asks about Priya's phone call or her relationship with Julian regarding business",
+      "significance": "Explains Priya's secretiveness — she's building an IP case against Julian, not planning murder. Her motive is legal, not lethal.",
+      "redHerring": true,
+      "connectedTo": ["priya-doorway"]
+    },
+    {
+      "id": "leo-smell",
+      "type": "testimony",
+      "title": "Dr. Leo Chen — Medical Observations",
+      "content": "INTERVIEW — Dr. Leo Chen\n\nQ: You performed CPR on Julian. What did you observe?\nA: [long pause] The symptoms were... very fast. Flushed skin, rapid breathing, then sudden collapse. When I performed rescue breathing, I noticed... a faint bitter almond smell. I'm an ER doctor. I know what that indicates.\n\nQ: What does it indicate?\nA: Cyanide poisoning. Potassium cyanide specifically — it has a characteristic bitter almond odor. Not everyone can smell it — it's genetic. I can.\n\nQ: Why didn't you report this immediately?\nA: Because if I'm right, then one of my oldest friends murdered another one of my oldest friends. I needed... a moment. I know that's not professional. I reported it to the responding officers when they arrived.\n\nQ: Did Julian tell you anything before the dinner?\nA: [pause] He called me last Friday. He said he had something important to discuss about Diana. About the fund. He said he'd found something. He didn't give me details — just that he wanted me to know in case anything went wrong.",
+      "displayAs": "transcript",
+      "discoveredBy": "Player interviews Leo specifically about medical observations, the CPR, or asks what he noticed",
+      "significance": "Leo's medical expertise identified cyanide. His prior knowledge from Julian's call points to Diana and the fund. He's the key corroborating witness.",
+      "redHerring": false,
+      "connectedTo": ["forensic-wine", "fund-audit"]
+    }
+  ],
+  "locations": [
+    {
+      "name": "The Dining Room",
+      "description": "A private room at The Amber Room restaurant. Round table with five chairs, white tablecloth, candles, wine glasses. The remains of dinner still on the table. Julian's chair is pushed back, napkin on the floor.",
+      "availableEvidence": ["seating-chart", "forensic-wine"],
+      "atmosphere": "Hushed, tense. The meal was interrupted mid-course. Plates half-finished. The wine bottle sits open in the center. Julian's glass is marked with an evidence tag."
+    },
+    {
+      "name": "The Hallway",
+      "description": "A corridor outside the private dining room. Leads to the main restaurant, restrooms, and back exit. One security camera covers the hallway.",
+      "availableEvidence": ["priya-doorway"],
+      "atmosphere": "Quiet, carpeted. The door to the dining room was left ajar during dinner."
+    },
+    {
+      "name": "The Restroom",
+      "description": "Men's restroom near the dining room. Clean, marble counters. Fresh dent in the drywall near the paper towel dispenser.",
+      "availableEvidence": ["marcus-knuckles"],
+      "atmosphere": "Sterile, bright lighting. The dent in the wall is at fist height."
+    },
+    {
+      "name": "Julian's Car",
+      "description": "A black sedan in the restaurant's valet lot. Personal effects inside include a briefcase and jacket.",
+      "availableEvidence": ["usb-drive"],
+      "atmosphere": "Neat, organized. The briefcase is unlocked."
+    }
+  ],
+  "redHerrings": [
+    {
+      "description": "Marcus's bruised knuckles and violent temper",
+      "whyMisleading": "Marcus had motive (debt), means (physical violence), and suspicious behavior (hiding bruised knuckles). Players might think he attacked Julian.",
+      "actualExplanation": "Marcus punched the restroom wall in frustration after Julian refused to lend him more money. He's hiding it because it looks bad, not because it's related to the murder."
+    },
+    {
+      "description": "Priya's secret phone call and lie about her location",
+      "whyMisleading": "Priya lied about not being present during the toast, was on a mysterious call, and had a grudge against Julian. Players might think she's the killer.",
+      "actualExplanation": "Priya was calling her IP lawyer about her patent case against Julian. She lied about her location because she was embarrassed about watching from the doorway — she was debating whether to confront Julian publicly about the stolen idea."
+    }
+  ],
+  "hints": [
+    {
+      "trigger": "Player hasn't asked about the wine or forensics after 5+ messages",
+      "content": "The police report mentions something unusual about the toxicology results. You might want to look at the forensic analysis of Julian's wine glass.",
+      "costPoints": 50
+    },
+    {
+      "trigger": "Player suspects Marcus or Priya after 10+ messages",
+      "content": "Consider: the poison was in a capsule, suggesting premeditation. Who at that table had the most to lose from something Julian was about to do?",
+      "costPoints": 50
+    },
+    {
+      "trigger": "Player hasn't examined Diana's ring after finding forensic-wine",
+      "content": "The forensic report mentions a 'fast-dissolving capsule.' Someone brought that capsule to the dinner. Where could they have concealed it?",
+      "costPoints": 50
+    }
+  ],
+  "narrative": {
+    "opening": "Saturday night. The Amber Room, a private dining club downtown. Five old college friends reunite for the first time in a decade. Julian Cross — venture capitalist, charmer, the one who always picked up the tab — organized the dinner.\n\nAt 7:25 PM, Julian collapsed at the table mid-sentence. He was dead before the paramedics arrived.\n\nThe restaurant is sealed. The four surviving guests are in separate rooms. The wine is being tested. And you've just arrived.\n\nWhat would you like to do first, detective?",
+    "aiPersonality": "You are a seasoned case handler — professional, slightly world-weary, with a dry wit. You've seen enough murders to know that the obvious suspect is rarely the right one. Present information neutrally but atmospherically. When describing scenes, use sensory details. When relaying witness statements, capture their mannerisms. Never editorialize about who you think did it.",
+    "revealScript": "Diana Voss killed Julian Cross. She'd been embezzling from their shared investment fund for four years — $2.3 million siphoned through fake management fees. Julian found out, hired forensic accountants, and was days from filing a fraud report.\n\nHe organized this dinner as his stage — 'to old friends and honest dealings' was his opening shot. Diana recognized the threat. She'd prepared.\n\nThree weeks before the dinner, she purchased a custom ring from Berkov & Sons — silver, with a hidden compartment under the onyx setting. She loaded it with a fast-dissolving potassium cyanide capsule.\n\nDuring the toast, while all eyes were on Julian standing with his glass raised, Diana reached across the table to clink glasses — a natural gesture. She held her own glass in her left hand and reached with her right. The ring hand. The capsule dropped into his wine and dissolved in seconds.\n\nJulian drank. Seven minutes later, he was dead.\n\nThe evidence was in his jacket the whole time — a USB drive with the complete audit. Diana didn't know about it. If she had, she might have taken it. Instead, it became the prosecution's exhibit A."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "caseboard",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"pnpm dev:server\" \"pnpm dev:web\"",
+    "dev:server": "cd server && pnpm dev",
+    "dev:web": "cd web && pnpm dev",
+    "validate-case": "bash scripts/validate-case.sh",
+    "compile-case": "tsx scripts/compile-case.ts"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "^5.8.3"
+  }
+}
